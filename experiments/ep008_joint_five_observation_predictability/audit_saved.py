@@ -70,6 +70,9 @@ def audit() -> dict[str, object]:
             frame[column] = pd.to_datetime(frame[column], format="%Y-%m-%d", errors="raise").dt.date
     if predictions.sample_id.tolist() != frozen_ids.sample_id.tolist():
         raise ValueError("saved prediction IDs do not match the frozen ID file")
+    identity_columns = ["sample_id", "decision_date", "endpoint_date"]
+    if not predictions[identity_columns].equals(frozen_ids[identity_columns]):
+        raise ValueError("saved prediction dates do not match the frozen ID file")
 
     labels = build_targets(rates, predictions.decision_date.tolist())
     if labels.sample_id.tolist() != predictions.sample_id.tolist():
