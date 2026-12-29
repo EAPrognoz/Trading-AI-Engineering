@@ -44,6 +44,15 @@ folder name is retained; it belongs to the published Episode 007.
 
 See [docs/series-map.md](docs/series-map.md) for the video-to-code map.
 
+## Code Labs
+
+| Lab | Parent episode | Practice ZIP | What the lab verifies |
+|---|---|---|---|
+| MLP Checkpoint Audit | [Bigger Neural Network](https://youtu.be/CCjrwdGoBvE) | [Download practice](code_labs/mlp_checkpoint/MLP_Checkpoint_Code_Lab_Practice_v1.zip) | Reproduce the saved earliest-minimum projected validation MAE selection across nine historical runs. |
+| Architecture Code Lab | [System map](https://youtu.be/YRGF0TWYnFo) | [Download practice](code_labs/architecture/Architecture_Code_Lab_Practice_v1.zip) | Audit six actual SHA-256 references and documented feature order, scaler partition, and chronological boundaries in an archived research run. |
+
+Both exercises use limited research artifacts and Python 3.11+ standard-library audits. Neither performs new training, independent held-out evaluation, or profitability testing. The architecture checks the documented chain, not unprovided upstream inputs.
+
 ## Read-only data audits
 
 The [MT5 deal cost report](experiments/mt5_cost_report_r1/public/README.md)
