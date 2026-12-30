@@ -46,13 +46,21 @@ See [docs/series-map.md](docs/series-map.md) for the video-to-code map.
 
 ## Code Labs
 
-| Lab | Parent episode | Practice ZIP | What the lab verifies |
-|---|---|---|---|
-| MLP Checkpoint Audit | [Bigger Neural Network](https://youtu.be/CCjrwdGoBvE) | [Download practice](code_labs/mlp_checkpoint/MLP_Checkpoint_Code_Lab_Practice_v1.zip) | Reproduce the saved earliest-minimum projected validation MAE selection across nine historical runs. |
-| Architecture Code Lab | [System map](https://youtu.be/YRGF0TWYnFo) | [Download practice](code_labs/architecture/Architecture_Code_Lab_Practice_v1.zip) | Audit six actual SHA-256 references and documented feature order, scaler partition, and chronological boundaries in an archived research run. |
-| Decision Trees Frozen Rule Code Lab | [Decision Trees](https://youtu.be/KQuNs7M0TfQ) | [Download practice](code_labs/decision_trees/Decision_Trees_Frozen_Rule_Code_Lab_Practice_v1.zip) | Check equality and the next representable float32, including a deliberately wrong feature order. |
+The following index covers the nine downloadable practice ZIPs in `code_labs/` on `main`. Other series resources are linked from the episode table and [series map](docs/series-map.md).
 
-These exercises use limited research artifacts and Python 3.11+ standard-library audits. They do not perform new training, independent held-out evaluation, or profitability testing. The architecture checks the documented chain, not unprovided upstream inputs; the decision-tree test checks a known synthetic fixture against a frozen rule.
+| Lab video | Parent episode | Practice ZIP | What the lab verifies |
+|---|---|---|---|
+| [Architecture Code Lab](https://youtu.be/gmFeKmQhPzE) | [System map](https://youtu.be/YRGF0TWYnFo) | [Download practice](code_labs/architecture/Architecture_Code_Lab_Practice_v1.zip) | Audit six actual SHA-256 references and the documented feature order, scaler partition, and chronological boundaries in an archived research run. |
+| [Stronger Forex Forecast Code Lab](https://youtu.be/qiikYH3FK6I) | [Stronger Forex Forecast](https://youtu.be/T5FMA9OlYaE) | [Download practice](code_labs/stronger_forex_forecast/Stronger_Forex_Code_Lab_practice_v1.zip) | Check saved EURUSD H1 forecast-report completeness across 6,163 forecast points; reject a deliberately incomplete report. |
+| [Numeric Parity Code Lab](https://youtu.be/ENkVFpLJA_o) | [Numeric Parity](https://youtu.be/FRMNfem-bYw) | [Download practice](code_labs/numeric_parity/Numeric_Parity_Code_Lab_practice_v1.zip) | Audit the saved numerical-parity evidence. |
+| [MSE vs MAE Code Lab](https://youtu.be/rJYteq1zMWs) | [MSE vs MAE](https://youtu.be/pa5q8Jl0U74) | [Download practice](code_labs/mse_mae/MSE_MAE_Code_Lab_practice_v1.zip) | Recompute saved aggregate error comparisons and reject a mismatched origin count. |
+| [5-Step FX Code Lab](https://youtu.be/pouZAEmBhHs) | [5-Step FX Forecast](https://youtu.be/A9DG4A3vdBo) | [Download practice](code_labs/five_step_fx/Five_Step_FX_Code_Lab_Practice.zip) | Audit saved endpoint and full-path forecast scores; reject a missing intermediate horizon. |
+| [Feature-Axis CNN Code Lab](https://youtu.be/r330JjlAEJY) | [Feature-Axis CNN](https://youtu.be/Xt8el4ygZTk) | [Download practice](code_labs/feature_axis_cnn/Feature_Axis_CNN_Code_Lab_Practice_v1.zip) | Check known-input tensor values and feature order before inference; shape alone is insufficient. |
+| [NNL Final Test Code Lab](https://youtu.be/hMMt2MunVh4) | [Watch a Neural Network Learn](https://youtu.be/U6UDjNMf2Pc) | [Download practice](code_labs/nnl_final_test/NNL_Final_Test_Code_Lab_Practice_v1.zip) | Audit 64 saved predictions and independently recalculate their MSE. |
+| [MLP Checkpoint Audit](https://youtu.be/6ZgmccMJvwE) | [Bigger Neural Network](https://youtu.be/CCjrwdGoBvE) | [Download practice](code_labs/mlp_checkpoint/MLP_Checkpoint_Code_Lab_Practice_v1.zip) | Reproduce the saved earliest-minimum projected validation MAE selection across nine historical runs. |
+| [Decision Trees Frozen Rule Code Lab](https://youtu.be/p3IaX-IjLOs) | [Decision Trees](https://youtu.be/KQuNs7M0TfQ) | [Download practice](code_labs/decision_trees/Decision_Trees_Frozen_Rule_Code_Lab_Practice_v1.zip) | Check equality and the next representable float32, including a deliberately wrong feature order. |
+
+These exercises use limited research artifacts and Python 3.11+ standard-library audits. They do not perform new training, independent held-out evaluation, or profitability testing. The architecture checks the documented chain, not unprovided upstream inputs; the decision-tree test checks a known synthetic fixture against a frozen rule. The feature-axis CNN exercise checks a known-input fixture, not arbitrary stale labels or new market inference.
 
 ## Read-only data audits
 
