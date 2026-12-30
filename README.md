@@ -50,8 +50,9 @@ See [docs/series-map.md](docs/series-map.md) for the video-to-code map.
 |---|---|---|---|
 | MLP Checkpoint Audit | [Bigger Neural Network](https://youtu.be/CCjrwdGoBvE) | [Download practice](code_labs/mlp_checkpoint/MLP_Checkpoint_Code_Lab_Practice_v1.zip) | Reproduce the saved earliest-minimum projected validation MAE selection across nine historical runs. |
 | Architecture Code Lab | [System map](https://youtu.be/YRGF0TWYnFo) | [Download practice](code_labs/architecture/Architecture_Code_Lab_Practice_v1.zip) | Audit six actual SHA-256 references and documented feature order, scaler partition, and chronological boundaries in an archived research run. |
+| Decision Trees Frozen Rule Code Lab | [Decision Trees](https://youtu.be/KQuNs7M0TfQ) | [Download practice](code_labs/decision_trees/Decision_Trees_Frozen_Rule_Code_Lab_Practice_v1.zip) | Check equality and the next representable float32, including a deliberately wrong feature order. |
 
-Both exercises use limited research artifacts and Python 3.11+ standard-library audits. Neither performs new training, independent held-out evaluation, or profitability testing. The architecture checks the documented chain, not unprovided upstream inputs.
+These exercises use limited research artifacts and Python 3.11+ standard-library audits. They do not perform new training, independent held-out evaluation, or profitability testing. The architecture checks the documented chain, not unprovided upstream inputs; the decision-tree test checks a known synthetic fixture against a frozen rule.
 
 ## Read-only data audits
 
