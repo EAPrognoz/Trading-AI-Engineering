@@ -46,7 +46,7 @@ See [docs/series-map.md](docs/series-map.md) for the video-to-code map.
 
 ## Code Labs
 
-The following index covers the nine downloadable practice ZIPs in `code_labs/` on `main`. Other series resources are linked from the episode table and [series map](docs/series-map.md).
+The following index covers the ten downloadable practice ZIPs in `code_labs/` on `main`. Other series resources are linked from the episode table and [series map](docs/series-map.md).
 
 | Lab video | Parent episode | Practice ZIP | What the lab verifies |
 |---|---|---|---|
@@ -59,6 +59,7 @@ The following index covers the nine downloadable practice ZIPs in `code_labs/` o
 | [NNL Final Test Code Lab](https://youtu.be/hMMt2MunVh4) | [Watch a Neural Network Learn](https://youtu.be/U6UDjNMf2Pc) | [Download practice](code_labs/nnl_final_test/NNL_Final_Test_Code_Lab_Practice_v1.zip) | Audit 64 saved predictions and independently recalculate their MSE. |
 | [MLP Checkpoint Audit](https://youtu.be/6ZgmccMJvwE) | [Bigger Neural Network](https://youtu.be/CCjrwdGoBvE) | [Download practice](code_labs/mlp_checkpoint/MLP_Checkpoint_Code_Lab_Practice_v1.zip) | Reproduce the saved earliest-minimum projected validation MAE selection across nine historical runs. |
 | [Decision Trees Frozen Rule Code Lab](https://youtu.be/p3IaX-IjLOs) | [Decision Trees](https://youtu.be/KQuNs7M0TfQ) | [Download practice](code_labs/decision_trees/Decision_Trees_Frozen_Rule_Code_Lab_Practice_v1.zip) | Check equality and the next representable float32, including a deliberately wrong feature order. |
+| Graph Models Causal Edges Code Lab | [Graph Models](https://youtu.be/O-1nC9AmfUo) | [Download practice](code_labs/graph_models/Graph_Models_Causal_Edges_Code_Lab_Practice_v1.zip) | Check causal topology and predecessor means on a synthetic five-node fixture; reject reversed, duplicate and missing edges. |
 
 These exercises use limited research artifacts and Python 3.11+ standard-library audits. They do not perform new training, independent held-out evaluation, or profitability testing. The architecture checks the documented chain, not unprovided upstream inputs; the decision-tree test checks a known synthetic fixture against a frozen rule. The feature-axis CNN exercise checks a known-input fixture, not arbitrary stale labels or new market inference.
 
