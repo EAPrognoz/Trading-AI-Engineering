@@ -46,7 +46,7 @@ See [docs/series-map.md](docs/series-map.md) for the video-to-code map.
 
 ## Code Labs
 
-The following index covers the ten downloadable practice ZIPs in `code_labs/` on `main`. Other series resources are linked from the episode table and [series map](docs/series-map.md).
+The following index covers the eleven downloadable practice ZIPs in `code_labs/` on `main`. Other series resources are linked from the episode table and [series map](docs/series-map.md).
 
 | Lab video | Parent episode | Practice ZIP | What the lab verifies |
 |---|---|---|---|
@@ -60,8 +60,9 @@ The following index covers the ten downloadable practice ZIPs in `code_labs/` on
 | [MLP Checkpoint Audit](https://youtu.be/6ZgmccMJvwE) | [Bigger Neural Network](https://youtu.be/CCjrwdGoBvE) | [Download practice](code_labs/mlp_checkpoint/MLP_Checkpoint_Code_Lab_Practice_v1.zip) | Reproduce the saved earliest-minimum projected validation MAE selection across nine historical runs. |
 | [Decision Trees Frozen Rule Code Lab](https://youtu.be/p3IaX-IjLOs) | [Decision Trees](https://youtu.be/KQuNs7M0TfQ) | [Download practice](code_labs/decision_trees/Decision_Trees_Frozen_Rule_Code_Lab_Practice_v1.zip) | Check equality and the next representable float32, including a deliberately wrong feature order. |
 | [Graph Models Causal Edges Code Lab](https://youtu.be/wALx20y_AbE) | [Graph Models](https://youtu.be/O-1nC9AmfUo) | [Download practice](code_labs/graph_models/Graph_Models_Causal_Edges_Code_Lab_Practice_v1.zip) | Check causal topology and predecessor means on a synthetic five-node fixture; reject reversed, duplicate and missing edges. |
+| [Temporal CNN Time-Axis Code Lab](https://youtu.be/XVFe3xRihbo) | [Temporal CNN](https://youtu.be/3HHmuT5vCSI) | [Download practice](code_labs/temporal_cnn/Temporal_CNN_Time_Axis_Code_Lab_Practice_v1.zip) | Check known interior values, receptive field and rejection of a future impulse; reject intentional reshape and right-padding mutants. |
 
-These exercises use limited research artifacts and Python 3.11+ standard-library audits. They do not perform new training, independent held-out evaluation, or profitability testing. The architecture checks the documented chain, not unprovided upstream inputs; the decision-tree test checks a known synthetic fixture against a frozen rule. The feature-axis CNN exercise checks a known-input fixture, not arbitrary stale labels or new market inference.
+Requirements vary by lab; follow the README inside each ZIP. Nine packs use only the Python standard library. Feature-Axis CNN requires Python 3.11+ with NumPy and pandas; Temporal CNN requires Python 3.11+ with CPU PyTorch. These exercises use limited research artifacts and targeted audits. They do not perform new training, independent held-out evaluation, or profitability testing. The architecture checks the documented chain, not unprovided upstream inputs; the decision-tree test checks a known synthetic fixture against a frozen rule. The feature-axis CNN exercise checks a known-input fixture, not arbitrary stale labels or new market inference.
 
 ## Read-only data audits
 
